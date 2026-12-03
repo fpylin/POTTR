@@ -444,6 +444,7 @@ CS3002	CDK4/6_inhibitor
 CS3005	adenosine_A2A_receptor_antagonist
 CS3006|CS 3006|CS-3006	MEK_inhibitor
 CS5001|CS 5001|CS-5001	anti-ROR1_antibody-drug_conjugate
+CS5006	anti-ITGB4_antibody-drug_conjugate,topoisomerase_inhibitor_1-payload
 CS5007	bispecific_EGFR/ERBB3_antibody-drug_conjugate
 CT-179	OLIG2_inhibitor
 CT-202	anti-NECTIN4_antibody-drug_conjugate
@@ -852,6 +853,7 @@ HH3806	BET_inhibitor
 HKT288|HKT 288|Maytansine-based ADC HKT-288	anti-CDH6_antibody-drug_conjugate
 HLX301|HLX-301	bispecific_PD-L1/TIGIT_antibody
 HLX48	bispecific-EGFR/cMET_antibody-drug_conjugate
+HLX49	biparatopic_ERBB2_antibody-drug_conjugate
 HLX60|HLX 60|HLX-60	anti-GARP_monoclonal_antibody
 HM97662	EZH1/2_inhibitor
 HMPL-760	BTK_inhibitor
@@ -1001,6 +1003,7 @@ JS-009|JS009	anti-CD112R_monoclonal_antibody
 JS-207|JS207	bispecific_PD-1/VEGF_antibody
 JSKN016HC	bispecific_ERBB3/TROP2_antibody
 JSKN033|JSKN-003	biparatopic_anti-ERBB2_antibody-drug_conjugate-anti-PD-L1_antibody; JSKN003 + Envafolimab
+K-1728	PI3Kalpha_inhibitor,mutant_selective,kinase/helical_domain
 KER-050	modified_ActRIIA_ligand_trap_protein
 KF-0210	prostaglandin_EP4_receptor_inhibitor
 KGX101	IL-12_Fc-fusion_protein
@@ -1597,6 +1600,7 @@ SHR-2002|SHR 2002	bispecific_CD112R/TIGIT_antibody
 SHR-4602|SHR4602	anti-ERBB2_antibody-drug_conjugate,topoisomerase_inhibitor_1-payload
 SHR-4685	unknown_drug_class
 SHR-4849|IDE849	anti-DLL3_antibody-drug_conjugate
+SHR-8203	cancer_therapy,undisclosed_mechanism
 SL-28	allogeneic_cell_therapy,unspecified_mechanism
 SLC3010|SLC-3010	anti-IL-2_antibody_conjugate
 SLN124	siRNA_therapy,TMPRSS6-targeting
@@ -1634,6 +1638,7 @@ Sanritatug|SG301	anti-CD38_monoclonal_antibody
 Sapablursen	antisense_oligonucleotide_therapy,TMPRSS6-targeting
 Sapanisertib|MLN0128|TAK-228	mTORC1/mTORC2_inhibitor
 Sapu003	mTORC1/mTORC2_inhibitor
+Sapu006	docetaxel-loaded_nanopharmaceutical
 Sargramostim|23-L-Leucinecolony-Stimulating Factor 2|DRG-0012|Leukine|Prokine|Sagramostim|Sargramostatin|rhu GM-CFS	Granulocyte-Macrophage_Colony_Stimulating_Factor
 Saruparib|AZD5305|AZD-5305	PARP1-selective_inhibitor
 Sasanlimab|PF-06801591	anti-PD-1_monoclonal_antibody
@@ -1685,6 +1690,7 @@ Spartalizumab|PDR-001|PDR001	anti-PD-1_monoclonal_antibody
 Streptozotocin	alkylating_agent
 Stupp regimen|Stupp protocol	Temozolomide + Radiotherapy
 Sturlimogene Erparepvec	oncolytic_herpes_simplex_virus
+Sturlimogene Erparepvec|STX-721/PFL-721	EGFR_inhibitor,exon_20_selective; ERBB2_inhibitor,exon_20_selective
 Subasumstat|TAK-981	SUMOylation_inhibitor
 Sugemalimab|CS1001|CS 1001|CS-1001|WBP 315|WBP-315|WBP315	anti-PD-L1_monoclonal_antibody
 Sulanemadlin|ALRN-6924	MDM2_inhibitor
@@ -1695,6 +1701,7 @@ Surovatamig|AZD0486|TNB-486	bispecific_T-cell_engager,CD19-targeting
 Surufatinib|HMPL-012	VEGFR_inhibitor; FGFR1_inhibitor; CSF1R_inhibitor
 Surzebiclimab|BGB-A425|BGB A425|BGBA425	anti-TIM3_monoclonal_antibody
 Surzetoclax|ABBV-453	BCL2_inhibitor
+Sutetinib Maleate	EGFR_inhibitor,mutant-selective,irreversible
 Sym021	anti-PD-1_monoclonal_antibody
 Systemic Immune Checkpoint Inhibition	immune_checkpoint_blockade
 T-025	CLK_inhibitor
@@ -1817,6 +1824,7 @@ Tuvusertib|M1774	ATR_inhibitor
 Tuvutromstat|IDE397|IDE-397	MAT2A_inhibitor
 Tyrphostin AG1296|AG1296	PDGFR_inhibitor
 UB-VV111	gene_therapy,CAR-T-cell_generating,CD19-targeting
+UB-VV500	autologous_CAR-T-cell_therapy,BCMA/GPRC5D-targeting
 UNC1062	MERTK_inhibitor
 Ubamatamab|REGN4018	bispecific_T-cell_engager,MUC16-targeting
 Ublituximab	anti-CD20_monoclonal_antibody
@@ -1979,11 +1987,3 @@ modakafusp alfa|TAK-573	IFN_alpha2b-CD38_fusion_protein
 phosphorus-32|OncoSil	brachytherapy
 rHuPH20|Chemophase|Hyaluronidase Recombinant Human|Hyaluronidase-oysk|Hylenex|Recombinant Human Hyaluronidase	recombinant_human_hyaluronidase
 radioactive iodine	radioactive_iodine_therapy
-UB-VV500	autologous_CAR-T-cell_therapy,BCMA/GPRC5D-targeting
-HLX49	biparatopic_ERBB2_antibody-drug_conjugate
-CS5006	anti-ITGB4_antibody-drug_conjugate,topoisomerase_inhibitor_1-payload
-K-1728	PI3Kalpha_inhibitor,mutant_selective,kinase/helical_domain
-SHR-8203	cancer_therapy,undisclosed_mechanism
-Sturlimogene Erparepvec|STX-721/PFL-721	EGFR_inhibitor,exon_20_selective; ERBB2_inhibitor,exon_20_selective
-Sutetinib Maleate	EGFR_inhibitor,mutant-selective,irreversible
-Sapu006	docetaxel-loaded_nanopharmaceutical
