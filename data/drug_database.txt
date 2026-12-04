@@ -1987,3 +1987,9 @@ modakafusp alfa|TAK-573	IFN_alpha2b-CD38_fusion_protein
 phosphorus-32|OncoSil	brachytherapy
 rHuPH20|Chemophase|Hyaluronidase Recombinant Human|Hyaluronidase-oysk|Hylenex|Recombinant Human Hyaluronidase	recombinant_human_hyaluronidase
 radioactive iodine	radioactive_iodine_therapy
+LB2501	gene_therapy,CAR-T-cell_generating,CD19/CD20-targeting
+BG-T0920	trispecific_T-cell_engager,BAFF-R/CD22-targeting
+RZ903	cancer_therapy,undisclosed_mechanism
+DAX-044	IL-12-based_tumor-targeting_immunocytokine
+BG-92505	KEAP1_activator
+BP58	anti-ERBB2_monoclonal_antibody
