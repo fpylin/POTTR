@@ -276,11 +276,13 @@ BG-75098	CDK2_inhibitor
 BG-75202	KAT6A/B_inhibitor
 BG-85738	pan-RAS_inhibitor,undisclosed_mechanism
 BG-89894	MAT2A_inhibitor
+BG-92505	KEAP1_activator
 BG-C0902	anti-EGFR/cMET_antibody-drug_conjugate
 BG-C0979	anti-ADAM9_antibody-drug_conjugate
 BG-C137	anti-FGFR2b_antibody-drug_conjugate
 BG-C477	anti-CEACAM5_antibody-drug_conjugate
 BG-C9074	anti-B7H4_antibody-drug_conjugate
+BG-T0920	trispecific_T-cell_engager,BAFF-R/CD22-targeting
 BG-T187|BGT187	trispecific_EGFR/cMET/cMET_antibody
 BGB-10188	PI3K-delta_inhibitor
 BGB-15025	HPK1_inhibitor
@@ -348,6 +350,7 @@ BNT3214|PM8102	unknown_drug_class
 BNT3214|PMB8102	unknown_drug_class
 BNT329	anti-CA19-9_monoclonal_antibody
 BOS-342|BOS342|PRS342|PRS-342	bispecific_GPC3/4-1BB_antibody
+BP58	anti-ERBB2_monoclonal_antibody
 BPI-572270	pan-RAS_inhibitor,tricomplex_inhibitor
 BREAKWATER regimen|BREAKWATER	Fluorouracil + Oxaliplatin + Encorafenib + Cetuximab
 BSJ-03-123	CDK6_PROTAC_degrader
@@ -525,6 +528,7 @@ D3L-001|D3L 001|D3L001	bispecific_ERBB2/CD47_antibody
 D3L-002	bispecific_TIGIT/PVRIG_antibody
 D3S-002	ERK_inhibitor
 D3S-003	KRAS_G12D_inhibitor,ON/OFF-state_inhibitor
+DAX-044	IL-12-based_tumor-targeting_immunocytokine
 DB-1310|DB1310	anti-ERBB3_antibody-drug_conjugate
 DB-1317	unknown_drug_class
 DB-1324|DB1324	anti-CDH17_antibody-drug_conjugate
@@ -1020,6 +1024,7 @@ KU-55933	ATM_inhibitor
 Kesonotide	hGIIA-vimentin_inhibitor
 LAVA-051	bispecific_T-cell_engager,CD1d-targeting
 LAVA-1266	bispecific_T-cell_engager,CD123-targeting
+LB2501	gene_therapy,CAR-T-cell_generating,CD19/CD20-targeting
 LBL-024|LBL024	bispecific_PD-L1/4-1BB_antibody
 LBL-101|LBL101	bispecific_PD-L1/CD47_antibody
 LHRH Agonist	LHRH_agonist
@@ -1511,6 +1516,7 @@ RO7759065	unknown_drug_class
 RO7851624	cancer_therapy,undisclosed_mechanism
 ROS1_inhibitor	EGFR/FLT3/FER/ROS1/IGF1R_inhibitor
 RX108|RX 108|RX-108|Sodium-Potassium Pump Inhibitor RX10	sodium-potassium_ATPase_inhibitor
+RZ903	cancer_therapy,undisclosed_mechanism
 Radiotherapy|Radiation Therapy|Radiation Ionizing Radiotherapy	radiotherapy
 Radium-223|GRA-223	radium_223_radionuclide
 Radvax	autologous_anticancer_vaccine
@@ -1987,9 +1993,3 @@ modakafusp alfa|TAK-573	IFN_alpha2b-CD38_fusion_protein
 phosphorus-32|OncoSil	brachytherapy
 rHuPH20|Chemophase|Hyaluronidase Recombinant Human|Hyaluronidase-oysk|Hylenex|Recombinant Human Hyaluronidase	recombinant_human_hyaluronidase
 radioactive iodine	radioactive_iodine_therapy
-LB2501	gene_therapy,CAR-T-cell_generating,CD19/CD20-targeting
-BG-T0920	trispecific_T-cell_engager,BAFF-R/CD22-targeting
-RZ903	cancer_therapy,undisclosed_mechanism
-DAX-044	IL-12-based_tumor-targeting_immunocytokine
-BG-92505	KEAP1_activator
-BP58	anti-ERBB2_monoclonal_antibody
