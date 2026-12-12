@@ -3182,3 +3182,5 @@ R2	XPO1	C528S	Chronic myelogenous leukaemia; Acute lymphoblastic leukaemia; Acut
 4	ERBB2	Oncogenic mutations; Amplification; Overexpression	Breast cancer; Solid Tumours	IKS014		NCT05872295
 4	ERBB2	Oncogenic mutations; Amplification; Overexpression	Solid tumours	HLX49		NCT07944690
 4	ERBB2	Protein expression; Amplification; Overexpression; Low protein expression	Solid tumours	VIR-5818		NCT05356741
+4	BRCA1	Loss-of-function mutations	Breast cancer; Ovarian cancer	RTx-161	Preclinical study. RTx-161 selectively killed mouse embryonic fibroblasts harbouring the PALB2-binding-defective Brca1cc/cc mutation (10 µM, P=0.004734 and P=0.016209) versus Brca1-WT cells. 	38580648
+4	PALB2	Loss-of-function mutations	Breast cancer	RTx-161	Preclinical study. RTx-161 selectively killed mouse embryonic fibroblasts harbouring the PALB2-binding-defective Brca1cc/cc mutation (10 µM, P=0.004734 and P=0.016209) versus Brca1-WT cells. 	38580648
