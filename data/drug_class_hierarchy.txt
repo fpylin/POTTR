@@ -1885,6 +1885,7 @@ cancer_therapy,PKMYT1-targeting	PKMYT1_inhibitor
 cancer_therapy,PLA2-targeting	PLA2_inhibitor
 cancer_therapy,PLK1-targeting	PLK1_inhibitor
 cancer_therapy,PORCN-targeting	PORCN_inhibitor
+cancer_therapy,POLQ-targeting	POLQ_inhibitor
 cancer_therapy,PPAR-alpha-targeting	PPAR-alpha_inhibitor
 cancer_therapy,PRAME-targeting	bispecific_T-cell_engager,PRAME-targeting
 cancer_therapy,PRAME-targeting	immuno-oncology_therapy,PRAME-targeting

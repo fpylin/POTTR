@@ -154,7 +154,7 @@ AZD3470	PRMT5_inhibitor,MTA-co-operative
 AZD3632	menin-MLL1_inhibitor
 AZD4045	allogeneic_CAR-T-cell_therapy,BCMA-targeting
 AZD4512|AZD 4512|AZD-4512	anti-CD22_antibody-drug_conjugate
-AZD4956	DNA_polymerase_theta_inhibitor
+AZD4956	POLQ_inhibitor
 AZD5438	CDK1/2/9_inhibitor
 AZD5492	bispecific_T-cell_engager,CD20-targeting
 AZD6422	autologous_CAR-T-cell_therapy,CLDN18.2-targeting
