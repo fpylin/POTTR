@@ -1515,6 +1515,7 @@ RO7673396	pan-KRAS_inhibitor,undisclosed_mechanism
 RO7759065	unknown_drug_class
 RO7851624	cancer_therapy,undisclosed_mechanism
 ROS1_inhibitor	EGFR/FLT3/FER/ROS1/IGF1R_inhibitor
+RTx-161	POLQ_inhibitor
 RX108|RX 108|RX-108|Sodium-Potassium Pump Inhibitor RX10	sodium-potassium_ATPase_inhibitor
 RZ903	cancer_therapy,undisclosed_mechanism
 Radiotherapy|Radiation Therapy|Radiation Ionizing Radiotherapy	radiotherapy
@@ -1993,4 +1994,3 @@ modakafusp alfa|TAK-573	IFN_alpha2b-CD38_fusion_protein
 phosphorus-32|OncoSil	brachytherapy
 rHuPH20|Chemophase|Hyaluronidase Recombinant Human|Hyaluronidase-oysk|Hylenex|Recombinant Human Hyaluronidase	recombinant_human_hyaluronidase
 radioactive iodine	radioactive_iodine_therapy
-RTx-161	POLQ_inhibitor
